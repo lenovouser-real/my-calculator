@@ -1,0 +1,84 @@
+#button {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding: 10px;
+  background-color: #4d4d4d;
+  border-radius: 10px;
+  margin-top: 30px;
+  width: 300px;
+  height: 300px;
+  margin: 0 auto;
+  text-align: center;
+}
+.buttons {
+  background-color: #333333;
+  border-radius: 5px;
+  width: 60px;
+  height: 60px;
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  border: 1px solid #333333;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5)
+}
+.buttons:hover {
+  background-color: #444444;
+}
+.buttons:active {
+  background-color: #555555;
+}
+#display {
+  width: 280px;
+  height: 50px;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: right;
+  padding: 10px;
+  background-color: #333333;
+  color: white;
+  border-radius: 5px;
+  border: 3px solid #000000;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+#calculator {
+  width: 300px;
+  margin: 0 auto;
+  text-align: center;
+  margin-top: 100px;
+  background-color: #4d4d4d;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+#opebtns {
+  background-color: #ffaa00;
+  box-shadow: 0 0 10px rgb(255, 175, 3, 0.5)
+}
+#opebtns:hover {
+  background-color: #ffbb00;
+}
+#opebtns:active {
+  background-color: #ffcc00;
+}
+#clearbtn {
+  background-color: #ff0000;
+  box-shadow: 0 0 10px rgb(255, 0, 0, 0.5)
+}
+#clearbtn:hover {
+  background-color: #d60000;
+}
+#clearbtn:active {
+  background-color: #b80000;
+}
+#resultbtn {
+  background-color: #00e31e;
+  box-shadow: 0 0 10px rgb(0, 255, 0, 0.5)
+}
+#resultbtn:hover {
+  background-color: #00c31e;
+}
+#resultbtn:active {
+  background-color: #00a31e;
+}
